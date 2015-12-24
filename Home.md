@@ -1,1 +1,1 @@
-Welcome to the LaserDream wiki!
+Welcome to the coherunce wiki!
