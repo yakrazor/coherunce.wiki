@@ -1,1 +1,1 @@
-Welcome to the coherunce wiki!
+Welcome to the Coherünce wiki!
