@@ -39,4 +39,6 @@ The audio thread and the laser thread should be the same.
 
 The UI thread should stuff pattern information into a thread-safe shared queue, and the real-time thread should receive a buffer from the audio input device, perform FFT, pull pattern data from the queue, transform the pattern data according to the FFT results and simultaneously put it in the laser DAC format and send it to the DAC's queue.
 
+### Questions
 
+* How is the pattern conversion clocked? At one level, the audio driver frame rate will drive the conversion process. But we still have to decide how much of the queue we want to convert in a given audio frame. Ideally you'd do all of it in one audio frame, so all of the pattern is reacting to the same audio, but it might produce better results to do a partial pattern per audio frame.
