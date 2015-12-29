@@ -12,13 +12,11 @@
 
 ### Some implementation requirements
 
-representation of laser patterns that enables composition and transformation
-
-main thread for UI which is not blocked by any operations, and does not block real-time activity
-audio thread to receive frames from soundcard and perform FFT
-laser thread to feed DAC
-
-fast conversion of laser pattern representation to DAC points
+* a representation of laser patterns that enables composition and transformation
+* main thread for UI which is not blocked by any operations, and does not block real-time activity
+* audio thread to receive frames from soundcard and perform FFT & other analysis
+* laser thread to feed DAC
+* fast conversion of laser pattern representation to DAC points
 
 ### Proposal
 
