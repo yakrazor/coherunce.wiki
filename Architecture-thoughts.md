@@ -31,7 +31,7 @@
 * main thread for UI which is not blocked by any operations, and does not block real-time activity
 * audio thread to receive frames from soundcard and perform FFT & other analysis
 * laser thread to feed DAC
-* fast conversion of laser pattern representation to DAC points
+* fast conversion of laser pattern representation to DAC structures (adding dwell points, splitting long lines, clipping to safety zone)
 
 ### Proposal
 
