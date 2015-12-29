@@ -1,0 +1,29 @@
+### Goals
+
+- be able to create simple and complex patterns & animations (call them "scenes"/"clips"/?)
+- be able to combine several patterns into a "composition"
+   - (methods of composition/blend modes? is it always additive, or are there other options?)
+- be able to modify patterns (or the entire composition) with simple or complex transformations, independently chosen (like FFGL effects)
+- be able to drive any points or parameters of a pattern or effect by:
+   - MIDI or OSC events
+   - audio FFT
+   - beat clock (MIDI or detected)
+   - *with as little latency as possible*
+
+### Some implementation requirements
+
+representation of laser patterns that enables composition and transformation
+
+main thread for UI which is not blocked by any operations, and does not block real-time activity
+audio thread to receive frames from soundcard and perform FFT
+laser thread to feed DAC
+
+fast conversion of laser pattern representation to DAC points
+
+### Proposal
+
+The audio thread and the laser thread should be the same. 
+
+The UI thread should stuff pattern information into a thread-safe shared queue, and the real-time thread should receive a buffer from the audio input device, perform FFT, pull pattern data from the queue, transform the pattern data according to the FFT results and simultaneously put it in the laser DAC format and send it to the DAC's queue.
+
+
