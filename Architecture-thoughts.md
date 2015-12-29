@@ -10,9 +10,24 @@
    - beat clock (MIDI or detected)
    - *with as little latency as possible*
 
+### Some possible pattern sources ("generators"?)
+
+* Simple polygon with point locations controllable via MIDI/OSC
+* Spirograph 
+* Live-editable Javascript
+* ILDA file loaded from disk
+
+### Some possible transformations/effects
+
+* Rotate/scale/skew pattern
+* Clone pattern in a grid
+* Modulate all lines with audio waveform
+* Replace every line segment in pattern with another pattern
+* Add noise to points 
+
 ### Some implementation requirements
 
-* a representation of laser patterns that enables composition and transformation
+* a user-facing representation of laser patterns that enables composition and transformation
 * main thread for UI which is not blocked by any operations, and does not block real-time activity
 * audio thread to receive frames from soundcard and perform FFT & other analysis
 * laser thread to feed DAC
