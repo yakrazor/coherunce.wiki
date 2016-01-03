@@ -8,6 +8,7 @@ ILDA Technical Standards
 ILDA Test Pattern
 - [12/30K Test Pattern](http://www.laserfx.com/Backstage.LaserFX.com/Systems/ildatest.ild)
 - [Instructions](http://www.laserfx.com/Backstage.LaserFX.com/Systems/Scanning3.html)
+- [Forum thread about KPPS and the test pattern](http://www.photonlexicon.com/forums/showthread.php/12333-quot-KPPS-quot-technical-definition-question)
 
 Ether Dream Laser DAC
 - [Developer Manual](http://ether-dream.com/manual.html)
